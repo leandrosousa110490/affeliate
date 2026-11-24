@@ -1,13 +1,13 @@
 {
-  "id": "be9458199c",
-  "slug": "2026-11-16-amazon-weekly-finds",
-  "title": "Best Amazon Weekly Deals (November 16, 2026) - Top Products Worth Watching",
+  "id": "f875b38cfd",
+  "slug": "2026-11-24-amazon-weekly-finds",
+  "title": "Best Amazon Weekly Deals (November 24, 2026) - Top Products Worth Watching",
   "description": "Fresh weekly Amazon picks selected from high-demand categories using discount, review, and rank signals. Updated every week.",
-  "publishedAt": "2026-11-16T00:00:00.000Z",
-  "weekLabel": "November 16, 2026",
+  "publishedAt": "2026-11-24T00:00:00.000Z",
+  "weekLabel": "November 24, 2026",
   "source": "manual",
   "productCount": 3,
-  "totalSavings": 674.4,
+  "totalSavings": 813.89,
   "sections": [
     {
       "name": "Top Video Game Deal",
@@ -23,24 +23,24 @@
           "savingsAmount": 4.39,
           "savingsPercent": 22,
           "rating": 4.7,
-          "reviewCount": 485,
+          "reviewCount": 490,
           "salesRank": 0,
           "isDeal": true,
           "category": "Top Video Game Deal",
           "keyword": "video game deal",
           "featureBullets": [
             "Verified discount signal: about 22% off list price.",
-            "Shopper confidence signal: 4.7 stars and 485 reviews.",
+            "Shopper confidence signal: 4.7 stars and 490 reviews.",
             "Specs highlight: Xbox Series X."
           ],
-          "manualSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 485 reviews. Key specs: Xbox Series X.",
+          "manualSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 490 reviews. Key specs: Xbox Series X.",
           "sourceTag": "manual",
-          "score": 96.79,
+          "score": 96.82,
           "reasons": [
             "22% discount signal",
-            "4.7 stars from 485 reviews"
+            "4.7 stars from 490 reviews"
           ],
-          "readableSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 485 reviews. Key specs: Xbox Series X."
+          "readableSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 490 reviews. Key specs: Xbox Series X."
         }
       ]
     },
@@ -49,33 +49,33 @@
       "intro": "One premium laptop with strong specs, high ratings, and discount value.",
       "products": [
         {
-          "asin": "B0897JY4NQ",
-          "title": "Lenovo Laptop V15 G6, AMD Ryzen 7 170, 16GB RAM, 512GB SSD, Windows 11 Pro",
-          "detailPageUrl": "https://www.amazon.com/dp/B0897JY4NQ?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/71APhts9w4L._AC_UY218_.jpg",
-          "priceAmount": 749.98,
-          "priceDisplay": "$749.98",
-          "savingsAmount": 100.01,
-          "savingsPercent": 12,
+          "asin": "B0FNDVRYB5",
+          "title": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home",
+          "detailPageUrl": "https://www.amazon.com/dp/B0FNDVRYB5?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/719ZdjMDwaL._AC_UY218_.jpg",
+          "priceAmount": 699.99,
+          "priceDisplay": "$699.99",
+          "savingsAmount": 109.5,
+          "savingsPercent": 14,
           "rating": 4.2,
-          "reviewCount": 186,
+          "reviewCount": 124,
           "salesRank": 0,
           "isDeal": true,
           "category": "High-Spec Laptop Deal",
           "keyword": "high spec laptop deal",
           "featureBullets": [
-            "Verified discount signal: about 12% off list price.",
-            "Shopper confidence signal: 4.2 stars and 186 reviews.",
-            "Specs highlight: Ryzen 7 170, 16GB, 512GB."
+            "Verified discount signal: about 14% off list price.",
+            "Shopper confidence signal: 4.2 stars and 124 reviews.",
+            "Specs highlight: Ryzen 7 250 Processor, 16GB."
           ],
-          "manualSummary": "Lenovo Laptop V15 G6, AMD Ryzen 7 170, 16GB RAM, 512GB SSD, Windows 11 Pro is currently listed at $749.98 with about 12% off versus list price. It has 4.2 stars across 186 reviews. Key specs: Ryzen 7 170, 16GB, 512GB.",
+          "manualSummary": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home is currently listed at $699.99 with about 14% off versus list price. It has 4.2 stars across 124 reviews. Key specs: Ryzen 7 250 Processor, 16GB.",
           "sourceTag": "manual",
-          "score": 75.63,
+          "score": 78.49,
           "reasons": [
-            "12% discount signal",
-            "4.2 stars from 186 reviews"
+            "14% discount signal",
+            "4.2 stars from 124 reviews"
           ],
-          "readableSummary": "Lenovo Laptop V15 G6, AMD Ryzen 7 170, 16GB RAM, 512GB SSD, Windows 11 Pro is currently listed at $749.98 with about 12% off versus list price. It has 4.2 stars across 186 reviews. Key specs: Ryzen 7 170, 16GB, 512GB."
+          "readableSummary": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home is currently listed at $699.99 with about 14% off versus list price. It has 4.2 stars across 124 reviews. Key specs: Ryzen 7 250 Processor, 16GB."
         }
       ]
     },
@@ -84,33 +84,33 @@
       "intro": "One high-quality TV with modern display specs and a solid discount.",
       "products": [
         {
-          "asin": "B0GT8GLWZH",
-          "title": "Hisense 65\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (65U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+",
-          "detailPageUrl": "https://www.amazon.com/dp/B0GT8GLWZH?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/81zOFKXGVUL._AC_UY218_.jpg",
-          "priceAmount": 529.99,
-          "priceDisplay": "$529.99",
-          "savingsAmount": 570,
-          "savingsPercent": 52,
-          "rating": 4.2,
-          "reviewCount": 400,
+          "asin": "B0GR9NQZQQ",
+          "title": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
+          "detailPageUrl": "https://www.amazon.com/dp/B0GR9NQZQQ?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/713rG67YfPL._AC_UY218_.jpg",
+          "priceAmount": 597.99,
+          "priceDisplay": "$597.99",
+          "savingsAmount": 700,
+          "savingsPercent": 54,
+          "rating": 4.4,
+          "reviewCount": 493,
           "salesRank": 0,
           "isDeal": true,
           "category": "Premium TV Deal",
           "keyword": "premium tv deal",
           "featureBullets": [
-            "Verified discount signal: about 52% off list price.",
-            "Shopper confidence signal: 4.2 stars and 400 reviews.",
-            "Specs highlight: 4K, QLED, 144Hz, Dolby Vision."
+            "Verified discount signal: about 54% off list price.",
+            "Shopper confidence signal: 4.4 stars and 493 reviews.",
+            "Specs highlight: Mini-LED, 4K, QLED, HDR10+."
           ],
-          "manualSummary": "Hisense 65\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (65U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+ is currently listed at $529.99 with about 52% off versus list price. It has 4.2 stars across 400 reviews. Key specs: 4K, QLED, 144Hz, Dolby Vision.",
+          "manualSummary": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch is currently listed at $597.99 with about 54% off versus list price. It has 4.4 stars across 493 reviews. Key specs: Mini-LED, 4K, QLED, HDR10+.",
           "sourceTag": "manual",
-          "score": 140.82,
+          "score": 145.94,
           "reasons": [
-            "52% discount signal",
-            "4.2 stars from 400 reviews"
+            "54% discount signal",
+            "4.4 stars from 493 reviews"
           ],
-          "readableSummary": "Hisense 65\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (65U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+ is currently listed at $529.99 with about 52% off versus list price. It has 4.2 stars across 400 reviews. Key specs: 4K, QLED, 144Hz, Dolby Vision."
+          "readableSummary": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch is currently listed at $597.99 with about 54% off versus list price. It has 4.4 stars across 493 reviews. Key specs: Mini-LED, 4K, QLED, HDR10+."
         }
       ]
     }

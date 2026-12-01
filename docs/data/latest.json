@@ -1,81 +1,46 @@
 {
-  "id": "f875b38cfd",
-  "slug": "2026-11-24-amazon-weekly-finds",
-  "title": "Best Amazon Weekly Deals (November 24, 2026) - Top Products Worth Watching",
+  "id": "5719c3c801",
+  "slug": "2026-12-01-amazon-weekly-finds",
+  "title": "Best Amazon Weekly Deals (December 1, 2026) - Top Products Worth Watching",
   "description": "Fresh weekly Amazon picks selected from high-demand categories using discount, review, and rank signals. Updated every week.",
-  "publishedAt": "2026-11-24T00:00:00.000Z",
-  "weekLabel": "November 24, 2026",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "weekLabel": "December 1, 2026",
   "source": "manual",
-  "productCount": 3,
-  "totalSavings": 813.89,
+  "productCount": 2,
+  "totalSavings": 390.02,
   "sections": [
     {
       "name": "Top Video Game Deal",
       "intro": "One standout game pick with strong reviews and a meaningful discount.",
       "products": [
         {
-          "asin": "B0FH5D89JR",
-          "title": "NBA 2K26 - Xbox Series X",
-          "detailPageUrl": "https://www.amazon.com/dp/B0FH5D89JR?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/811Mnde97WL._AC_UY218_.jpg",
-          "priceAmount": 15.6,
-          "priceDisplay": "$15.60",
-          "savingsAmount": 4.39,
-          "savingsPercent": 22,
-          "rating": 4.7,
-          "reviewCount": 490,
+          "asin": "B0H9Z71PJK",
+          "title": "NBA 2K27 - PlayStation 5",
+          "detailPageUrl": "https://www.amazon.com/dp/B0H9Z71PJK?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/81uApUmA8RL._AC_UY218_.jpg",
+          "priceAmount": 29.97,
+          "priceDisplay": "$29.97",
+          "savingsAmount": 40.02,
+          "savingsPercent": 57,
+          "rating": 4.8,
+          "reviewCount": 239,
           "salesRank": 0,
           "isDeal": true,
           "category": "Top Video Game Deal",
           "keyword": "video game deal",
           "featureBullets": [
-            "Verified discount signal: about 22% off list price.",
-            "Shopper confidence signal: 4.7 stars and 490 reviews.",
-            "Specs highlight: Xbox Series X."
+            "Verified discount signal: about 57% off list price.",
+            "Shopper confidence signal: 4.8 stars and 239 reviews.",
+            "Specs highlight: PlayStation 5."
           ],
-          "manualSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 490 reviews. Key specs: Xbox Series X.",
+          "manualSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.97 with about 57% off versus list price. It has 4.8 stars across 239 reviews. Key specs: PlayStation 5.",
           "sourceTag": "manual",
-          "score": 96.82,
+          "score": 158.13,
           "reasons": [
-            "22% discount signal",
-            "4.7 stars from 490 reviews"
+            "57% discount signal",
+            "4.8 stars from 239 reviews"
           ],
-          "readableSummary": "NBA 2K26 - Xbox Series X is currently listed at $15.60 with about 22% off versus list price. It has 4.7 stars across 490 reviews. Key specs: Xbox Series X."
-        }
-      ]
-    },
-    {
-      "name": "High-Spec Laptop Deal",
-      "intro": "One premium laptop with strong specs, high ratings, and discount value.",
-      "products": [
-        {
-          "asin": "B0FNDVRYB5",
-          "title": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home",
-          "detailPageUrl": "https://www.amazon.com/dp/B0FNDVRYB5?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/719ZdjMDwaL._AC_UY218_.jpg",
-          "priceAmount": 699.99,
-          "priceDisplay": "$699.99",
-          "savingsAmount": 109.5,
-          "savingsPercent": 14,
-          "rating": 4.2,
-          "reviewCount": 124,
-          "salesRank": 0,
-          "isDeal": true,
-          "category": "High-Spec Laptop Deal",
-          "keyword": "high spec laptop deal",
-          "featureBullets": [
-            "Verified discount signal: about 14% off list price.",
-            "Shopper confidence signal: 4.2 stars and 124 reviews.",
-            "Specs highlight: Ryzen 7 250 Processor, 16GB."
-          ],
-          "manualSummary": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home is currently listed at $699.99 with about 14% off versus list price. It has 4.2 stars across 124 reviews. Key specs: Ryzen 7 250 Processor, 16GB.",
-          "sourceTag": "manual",
-          "score": 78.49,
-          "reasons": [
-            "14% discount signal",
-            "4.2 stars from 124 reviews"
-          ],
-          "readableSummary": "Dell 16 Laptop, FHD+, AMD Ryzen 7 250 Processor, 16GB RAM, Windows 11 Home is currently listed at $699.99 with about 14% off versus list price. It has 4.2 stars across 124 reviews. Key specs: Ryzen 7 250 Processor, 16GB."
+          "readableSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.97 with about 57% off versus list price. It has 4.8 stars across 239 reviews. Key specs: PlayStation 5."
         }
       ]
     },
@@ -84,33 +49,33 @@
       "intro": "One high-quality TV with modern display specs and a solid discount.",
       "products": [
         {
-          "asin": "B0GR9NQZQQ",
-          "title": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
-          "detailPageUrl": "https://www.amazon.com/dp/B0GR9NQZQQ?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/713rG67YfPL._AC_UY218_.jpg",
-          "priceAmount": 597.99,
-          "priceDisplay": "$597.99",
-          "savingsAmount": 700,
-          "savingsPercent": 54,
-          "rating": 4.4,
-          "reviewCount": 493,
+          "asin": "B0GNTCJNTT",
+          "title": "Toshiba 55\" Z670R Series Mini-LED 4K UHD Smart Fire TV (55Z670R, 2026 New) - QLED, Native 144Hz, HDR10+, Dolby Vision IQ, REGZA Engine Zri, Dolby Atmos, Game Mode Pro, Alexa Built-in, Japan Quality",
+          "detailPageUrl": "https://www.amazon.com/dp/B0GNTCJNTT?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/81Ijqi50JpL._AC_UY218_.jpg",
+          "priceAmount": 399.99,
+          "priceDisplay": "$399.99",
+          "savingsAmount": 350,
+          "savingsPercent": 47,
+          "rating": 4.2,
+          "reviewCount": 200,
           "salesRank": 0,
           "isDeal": true,
           "category": "Premium TV Deal",
           "keyword": "premium tv deal",
           "featureBullets": [
-            "Verified discount signal: about 54% off list price.",
-            "Shopper confidence signal: 4.4 stars and 493 reviews.",
-            "Specs highlight: Mini-LED, 4K, QLED, HDR10+."
+            "Verified discount signal: about 47% off list price.",
+            "Shopper confidence signal: 4.2 stars and 200 reviews.",
+            "Specs highlight: Mini-LED, 4K, QLED, 144Hz."
           ],
-          "manualSummary": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch is currently listed at $597.99 with about 54% off versus list price. It has 4.4 stars across 493 reviews. Key specs: Mini-LED, 4K, QLED, HDR10+.",
+          "manualSummary": "Toshiba 55\" Z670R Series Mini-LED 4K UHD Smart Fire TV (55Z670R, 2026 New) - QLED, Native 144Hz, HDR10+, Dolby Vision IQ, REGZA Engine Zri, Dolby Atmos, Game Mode Pro, Alexa Built-in, Japan Quality is currently listed at $399.99 with about 47% off versus list price. It has 4.2 stars across 200 reviews. Key specs: Mini-LED, 4K, QLED, 144Hz.",
           "sourceTag": "manual",
-          "score": 145.94,
+          "score": 131.71,
           "reasons": [
-            "54% discount signal",
-            "4.4 stars from 493 reviews"
+            "47% discount signal",
+            "4.2 stars from 200 reviews"
           ],
-          "readableSummary": "Hisense 55\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (55U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch is currently listed at $597.99 with about 54% off versus list price. It has 4.4 stars across 493 reviews. Key specs: Mini-LED, 4K, QLED, HDR10+."
+          "readableSummary": "Toshiba 55\" Z670R Series Mini-LED 4K UHD Smart Fire TV (55Z670R, 2026 New) - QLED, Native 144Hz, HDR10+, Dolby Vision IQ, REGZA Engine Zri, Dolby Atmos, Game Mode Pro, Alexa Built-in, Japan Quality is currently listed at $399.99 with about 47% off versus list price. It has 4.2 stars across 200 reviews. Key specs: Mini-LED, 4K, QLED, 144Hz."
         }
       ]
     }

@@ -1,81 +1,46 @@
 {
-  "id": "0f3ba14d87",
-  "slug": "2026-12-08-amazon-weekly-finds",
-  "title": "Best Amazon Weekly Deals (December 8, 2026) - Top Products Worth Watching",
+  "id": "fe9c97540d",
+  "slug": "2026-12-15-amazon-weekly-finds",
+  "title": "Best Amazon Weekly Deals (December 15, 2026) - Top Products Worth Watching",
   "description": "Fresh weekly Amazon picks selected from high-demand categories using discount, review, and rank signals. Updated every week.",
-  "publishedAt": "2026-12-08T00:00:00.000Z",
-  "weekLabel": "December 8, 2026",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "weekLabel": "December 15, 2026",
   "source": "manual",
-  "productCount": 2,
-  "totalSavings": 310.03,
+  "productCount": 1,
+  "totalSavings": 1300.99,
   "sections": [
-    {
-      "name": "Top Video Game Deal",
-      "intro": "One standout game pick with strong reviews and a meaningful discount.",
-      "products": [
-        {
-          "asin": "B0H9Z71PJK",
-          "title": "NBA 2K27 - PlayStation 5",
-          "detailPageUrl": "https://www.amazon.com/dp/B0H9Z71PJK?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/81uApUmA8RL._AC_UY218_.jpg",
-          "priceAmount": 29.97,
-          "priceDisplay": "$29.97",
-          "savingsAmount": 40.02,
-          "savingsPercent": 57,
-          "rating": 4.8,
-          "reviewCount": 301,
-          "salesRank": 0,
-          "isDeal": true,
-          "category": "Top Video Game Deal",
-          "keyword": "video game deal",
-          "featureBullets": [
-            "Verified discount signal: about 57% off list price.",
-            "Shopper confidence signal: 4.8 stars and 301 reviews.",
-            "Specs highlight: PlayStation 5."
-          ],
-          "manualSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.97 with about 57% off versus list price. It has 4.8 stars across 301 reviews. Key specs: PlayStation 5.",
-          "sourceTag": "manual",
-          "score": 158.47,
-          "reasons": [
-            "57% discount signal",
-            "4.8 stars from 301 reviews"
-          ],
-          "readableSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.97 with about 57% off versus list price. It has 4.8 stars across 301 reviews. Key specs: PlayStation 5."
-        }
-      ]
-    },
     {
       "name": "Premium TV Deal",
       "intro": "One high-quality TV with modern display specs and a solid discount.",
       "products": [
         {
-          "asin": "B0DWBMW3LD",
-          "title": "INSIGNIA 75-inch Class QF Series LED 4K UHD QLED Smart Fire TV with Alexa Voice Remote (NS75-UQFL26)",
-          "detailPageUrl": "https://www.amazon.com/dp/B0DWBMW3LD?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/81wUj2hOh1L._AC_UY218_.jpg",
-          "priceAmount": 379.98,
-          "priceDisplay": "$379.98",
-          "savingsAmount": 270.01,
-          "savingsPercent": 42,
-          "rating": 4.3,
-          "reviewCount": 1334,
+          "asin": "B0GRK5D3RW",
+          "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
+          "detailPageUrl": "https://www.amazon.com/dp/B0GRK5D3RW?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/81AfQny0VhL._AC_UY218_.jpg",
+          "priceAmount": 1399,
+          "priceDisplay": "$1399.00",
+          "savingsAmount": 1300.99,
+          "savingsPercent": 48,
+          "rating": 4.2,
+          "reviewCount": 274,
           "salesRank": 0,
           "isDeal": true,
           "category": "Premium TV Deal",
           "keyword": "premium tv deal",
           "featureBullets": [
-            "Verified discount signal: about 42% off list price.",
-            "Shopper confidence signal: 4.3 stars and 1,334 reviews.",
-            "Specs highlight: 75-inch, 4K, QLED."
+            "Verified discount signal: about 48% off list price.",
+            "Shopper confidence signal: 4.2 stars and 274 reviews.",
+            "Specs highlight: 65 inch, OLED, 4K."
           ],
-          "manualSummary": "INSIGNIA 75-inch Class QF Series LED 4K UHD QLED Smart Fire TV with Alexa Voice Remote (NS75-UQFL26) is currently listed at $379.98 with about 42% off versus list price. It has 4.3 stars across 1,334 reviews. Key specs: 75-inch, 4K, QLED.",
+          "manualSummary": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model) is currently listed at $1399.00 with about 48% off versus list price. It has 4.2 stars across 274 reviews. Key specs: 65 inch, OLED, 4K.",
           "sourceTag": "manual",
-          "score": 130.71,
+          "score": 133.72,
           "reasons": [
-            "42% discount signal",
-            "4.3 stars from 1,334 reviews"
+            "48% discount signal",
+            "4.2 stars from 274 reviews"
           ],
-          "readableSummary": "INSIGNIA 75-inch Class QF Series LED 4K UHD QLED Smart Fire TV with Alexa Voice Remote (NS75-UQFL26) is currently listed at $379.98 with about 42% off versus list price. It has 4.3 stars across 1,334 reviews. Key specs: 75-inch, 4K, QLED."
+          "readableSummary": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model) is currently listed at $1399.00 with about 48% off versus list price. It has 4.2 stars across 274 reviews. Key specs: 65 inch, OLED, 4K."
         }
       ]
     }

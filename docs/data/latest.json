@@ -1,46 +1,81 @@
 {
-  "id": "6182b3f719",
-  "slug": "2026-12-21-amazon-weekly-finds",
-  "title": "Best Amazon Weekly Deals (December 21, 2026) - Top Products Worth Watching",
+  "id": "225ee75247",
+  "slug": "2026-12-28-amazon-weekly-finds",
+  "title": "Best Amazon Weekly Deals (December 28, 2026) - Top Products Worth Watching",
   "description": "Fresh weekly Amazon picks selected from high-demand categories using discount, review, and rank signals. Updated every week.",
-  "publishedAt": "2026-12-21T00:00:00.000Z",
-  "weekLabel": "December 21, 2026",
+  "publishedAt": "2026-12-28T00:00:00.000Z",
+  "weekLabel": "December 28, 2026",
   "source": "manual",
-  "productCount": 2,
-  "totalSavings": 690.04,
+  "productCount": 3,
+  "totalSavings": 761.34,
   "sections": [
     {
       "name": "Top Video Game Deal",
       "intro": "One standout game pick with strong reviews and a meaningful discount.",
       "products": [
         {
-          "asin": "B0H9Z71PJK",
-          "title": "NBA 2K27 - PlayStation 5",
-          "detailPageUrl": "https://www.amazon.com/dp/B0H9Z71PJK?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/81uApUmA8RL._AC_UY218_.jpg",
-          "priceAmount": 29.95,
-          "priceDisplay": "$29.95",
-          "savingsAmount": 40.04,
-          "savingsPercent": 57,
+          "asin": "B0D6J5Q94Y",
+          "title": "Sonic X Shadow Generations - Xbox Series X",
+          "detailPageUrl": "https://www.amazon.com/dp/B0D6J5Q94Y?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/81YVAtZh10L._AC_UY218_.jpg",
+          "priceAmount": 18.65,
+          "priceDisplay": "$18.65",
+          "savingsAmount": 31.34,
+          "savingsPercent": 63,
           "rating": 4.8,
-          "reviewCount": 463,
+          "reviewCount": 602,
           "salesRank": 0,
           "isDeal": true,
           "category": "Top Video Game Deal",
           "keyword": "video game deal",
           "featureBullets": [
-            "Verified discount signal: about 57% off list price.",
-            "Shopper confidence signal: 4.8 stars and 463 reviews.",
-            "Specs highlight: PlayStation 5."
+            "Verified discount signal: about 63% off list price.",
+            "Shopper confidence signal: 4.8 stars and 602 reviews.",
+            "Specs highlight: Xbox Series X."
           ],
-          "manualSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.95 with about 57% off versus list price. It has 4.8 stars across 463 reviews. Key specs: PlayStation 5.",
+          "manualSummary": "Sonic X Shadow Generations - Xbox Series X is currently listed at $18.65 with about 63% off versus list price. It has 4.8 stars across 602 reviews. Key specs: Xbox Series X.",
           "sourceTag": "manual",
-          "score": 159.37,
+          "score": 163.74,
           "reasons": [
-            "57% discount signal",
-            "4.8 stars from 463 reviews"
+            "63% discount signal",
+            "4.8 stars from 602 reviews"
           ],
-          "readableSummary": "NBA 2K27 - PlayStation 5 is currently listed at $29.95 with about 57% off versus list price. It has 4.8 stars across 463 reviews. Key specs: PlayStation 5."
+          "readableSummary": "Sonic X Shadow Generations - Xbox Series X is currently listed at $18.65 with about 63% off versus list price. It has 4.8 stars across 602 reviews. Key specs: Xbox Series X."
+        }
+      ]
+    },
+    {
+      "name": "High-Spec Laptop Deal",
+      "intro": "One premium laptop with strong specs, high ratings, and discount value.",
+      "products": [
+        {
+          "asin": "B0F2JMX6RG",
+          "title": "ASUS TUF Gaming F16 Gaming Laptop, 16\" FHD+ 144Hz IPS-Level 16:10 Display, Intel Core 5 210H, NVIDIA GeForce RTX 4050, 16GB DDR5, 512GB PCIe Gen4 SSD, Wi-Fi 6, Win11 Home, FX607VU-SS53",
+          "detailPageUrl": "https://www.amazon.com/dp/B0F2JMX6RG?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/71ZEi4fMrzL._AC_UY218_.jpg",
+          "priceAmount": 969.99,
+          "priceDisplay": "$969.99",
+          "savingsAmount": 230,
+          "savingsPercent": 19,
+          "rating": 4.5,
+          "reviewCount": 193,
+          "salesRank": 0,
+          "isDeal": true,
+          "category": "High-Spec Laptop Deal",
+          "keyword": "high spec laptop deal",
+          "featureBullets": [
+            "Verified discount signal: about 19% off list price.",
+            "Shopper confidence signal: 4.5 stars and 193 reviews.",
+            "Specs highlight: 144Hz, Intel Core 5 210H, 16GB, DDR5."
+          ],
+          "manualSummary": "ASUS TUF Gaming F16 Gaming Laptop, 16\" FHD+ 144Hz IPS-Level 16:10 Display, Intel Core 5 210H, NVIDIA GeForce RTX 4050, 16GB DDR5, 512GB PCIe Gen4 SSD, Wi-Fi 6, Win11 Home, FX607VU-SS53 is currently listed at $969.99 with about 19% off versus list price. It has 4.5 stars across 193 reviews. Key specs: 144Hz, Intel Core 5 210H, 16GB, DDR5.",
+          "sourceTag": "manual",
+          "score": 88.97,
+          "reasons": [
+            "19% discount signal",
+            "4.5 stars from 193 reviews"
+          ],
+          "readableSummary": "ASUS TUF Gaming F16 Gaming Laptop, 16\" FHD+ 144Hz IPS-Level 16:10 Display, Intel Core 5 210H, NVIDIA GeForce RTX 4050, 16GB DDR5, 512GB PCIe Gen4 SSD, Wi-Fi 6, Win11 Home, FX607VU-SS53 is currently listed at $969.99 with about 19% off versus list price. It has 4.5 stars across 193 reviews. Key specs: 144Hz, Intel Core 5 210H, 16GB, DDR5."
         }
       ]
     },
@@ -49,33 +84,33 @@
       "intro": "One high-quality TV with modern display specs and a solid discount.",
       "products": [
         {
-          "asin": "B0GT4Q3LCV",
-          "title": "Hisense 75\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (75U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+",
-          "detailPageUrl": "https://www.amazon.com/dp/B0GT4Q3LCV?tag=alyssasousa-20",
-          "imageUrl": "https://m.media-amazon.com/images/I/81+3kfq2YmL._AC_UY218_.jpg",
-          "priceAmount": 749.99,
-          "priceDisplay": "$749.99",
-          "savingsAmount": 650,
-          "savingsPercent": 46,
-          "rating": 4.2,
-          "reviewCount": 545,
+          "asin": "B0F53CZ4WT",
+          "title": "TCL 65 Inch Class QM8K Series | Mini LED QLED 4K HDR | 65QM8K, 2025 Model | 120HZ-144HZ Anti Reflective Wide Angle Screen Smart Google TV Dolby Atmos | Voice Remote Alexa Gaming Streaming Television",
+          "detailPageUrl": "https://www.amazon.com/dp/B0F53CZ4WT?tag=alyssasousa-20",
+          "imageUrl": "https://m.media-amazon.com/images/I/813ALMocWPL._AC_UY218_.jpg",
+          "priceAmount": 999.99,
+          "priceDisplay": "$999.99",
+          "savingsAmount": 500,
+          "savingsPercent": 33,
+          "rating": 4.4,
+          "reviewCount": 266,
           "salesRank": 0,
           "isDeal": true,
           "category": "Premium TV Deal",
           "keyword": "premium tv deal",
           "featureBullets": [
-            "Verified discount signal: about 46% off list price.",
-            "Shopper confidence signal: 4.2 stars and 545 reviews.",
-            "Specs highlight: 4K, QLED, 144Hz, Dolby Vision."
+            "Verified discount signal: about 33% off list price.",
+            "Shopper confidence signal: 4.4 stars and 266 reviews.",
+            "Specs highlight: 65 Inch, QLED, 4K, 120HZ."
           ],
-          "manualSummary": "Hisense 75\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (75U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+ is currently listed at $749.99 with about 46% off versus list price. It has 4.2 stars across 545 reviews. Key specs: 4K, QLED, 144Hz, Dolby Vision.",
+          "manualSummary": "TCL 65 Inch Class QM8K Series | Mini LED QLED 4K HDR | 65QM8K, 2025 Model | 120HZ-144HZ Anti Reflective Wide Angle Screen Smart Google TV Dolby Atmos | Voice Remote Alexa Gaming Streaming Television is currently listed at $999.99 with about 33% off versus list price. It has 4.4 stars across 266 reviews. Key specs: 65 Inch, QLED, 4K, 120HZ.",
           "sourceTag": "manual",
-          "score": 132.03,
+          "score": 111.08,
           "reasons": [
-            "46% discount signal",
-            "4.2 stars from 545 reviews"
+            "33% discount signal",
+            "4.4 stars from 266 reviews"
           ],
-          "readableSummary": "Hisense 75\" U6 Pro Series Mini LED ULED 4K UHD HDR Gaming AI Smart Fire TV (75U6SF Pro, 2026 New) - Hi-QLED, Native 144Hz, Motion Rate 480, Dolby Vision IQ Atmos, HDR10+, Glare-Free, Alexa+ is currently listed at $749.99 with about 46% off versus list price. It has 4.2 stars across 545 reviews. Key specs: 4K, QLED, 144Hz, Dolby Vision."
+          "readableSummary": "TCL 65 Inch Class QM8K Series | Mini LED QLED 4K HDR | 65QM8K, 2025 Model | 120HZ-144HZ Anti Reflective Wide Angle Screen Smart Google TV Dolby Atmos | Voice Remote Alexa Gaming Streaming Television is currently listed at $999.99 with about 33% off versus list price. It has 4.4 stars across 266 reviews. Key specs: 65 Inch, QLED, 4K, 120HZ."
         }
       ]
     }
